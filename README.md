@@ -18,4 +18,4 @@ If you are developing a production application, we recommend using TypeScript wi
 =======
 # SCT_WD_1
 i have built and designed a responsive landing page as a task 1 for my Skillcraft Technology internship in wev development domain 
->>>>>>> 10858e01f234465745463657cae2d8f0dcf9c1bc
+>>>>>>>deployed link task1  : "https://kmr26-aman.github.io/SCT_WD_1/"
